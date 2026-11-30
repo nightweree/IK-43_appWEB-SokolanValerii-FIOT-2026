@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кав'ярня Aroma — онлайн-замовлення кави з самовивозом">
+  <meta name="author" content="Соколан Валерій, ІК-43">
+  <title>Кав'ярня Aroma — онлайн-замовлення</title>
+</head>
+<body bgcolor="#faf6f0" text="#2a1810" link="#8a4b24" vlink="#5c3218">
+
+  <!-- ===== ШАПКА ===== -->
+  <header>
+    <table width="100%" cellpadding="10" cellspacing="0" bgcolor="#3b2418">
+      <tr>
+        <td width="90">
+          <a href="index.html" title="На головну">
+            <img src="images/logo.svg" alt="Логотип кав'ярні Aroma" width="70" height="70">
+          </a>
+        </td>
+        <td>
+          <h1><font color="#f3e6d3">Кав'ярня Aroma</font></h1>
+        </td>
+        <td align="right">
+          <nav>
+            <a href="#menu"><font color="#f3e6d3">Меню</font></a> |
+            <a href="#prices"><font color="#f3e6d3">Ціни</font></a> |
+            <a href="#how"><font color="#f3e6d3">Як замовити</font></a> |
+            <a href="#order"><font color="#f3e6d3">Замовлення</font></a> |
+            <a href="about.html"><font color="#d9a066"><b>Про застосунок</b></font></a>
+          </nav>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+  <main>
+    <!-- ===== ГОЛОВНИЙ БАНЕР ===== -->
+    <section>
+      <p align="center">
+        <img src="images/hero.svg" alt="Банер: чашка кави та напис «Замовляй онлайн — забирай без черги»"
+             width="800" height="320" title="Кав'ярня Aroma">
+      </p>
+      <h2 align="center">Замовляй онлайн — забирай без черги</h2>
+      <p align="center">
+        Оберіть напій, вкажіть час — і ваша кава буде готова саме тоді, коли ви прийдете.
+        Детальний опис предметної галузі та бізнес-логіки — на сторінці
+        <a href="about.html" target="_blank" title="Опис предметного середовища">«Про застосунок»</a>.
+      </p>
+    </section>
+
+    <hr>
+
+    <!-- ===== МЕНЮ (ЗОБРАЖЕННЯ) ===== -->
+    <section id="menu">
+      <h2>Наше меню</h2>
+      <table width="100%" cellpadding="8">
+        <tr align="center">
+          <td><img src="images/espresso.svg" alt="Еспресо" width="160" height="160"><h3>Еспресо</h3></td>
+          <td><img src="images/cappuccino.svg" alt="Капучино" width="160" height="160"><h3>Капучино</h3></td>
+          <td><img src="images/latte.svg" alt="Лате" width="160" height="160"><h3>Лате</h3></td>
+          <td><img src="images/matcha.svg" alt="Матча лате" width="160" height="160"><h3>Матча лате</h3></td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ===== ТАБЛИЦЯ ЦІН ===== -->
+    <section id="prices">
+      <h2>Ціни на напої</h2>
+      <table border="1" cellpadding="8" cellspacing="0" width="100%" bordercolor="#8a4b24">
+        <caption><b>Таблиця 1. Прайс-лист кав'ярні Aroma</b></caption>
+        <thead bgcolor="#e8d5bd">
+          <tr>
+            <th rowspan="2">№</th>
+            <th rowspan="2">Напій</th>
+            <th colspan="3">Ціна за об'єм, грн</th>
+            <th rowspan="2">Час приготування</th>
+          </tr>
+          <tr>
+            <th>S (250 мл)</th>
+            <th>M (350 мл)</th>
+            <th>L (450 мл)</th>
+          </tr>
+        </thead>
+        <tbody align="center">
+          <tr><td>1</td><td align="left">Еспресо</td><td>45</td><td>—</td><td>—</td><td>2 хв</td></tr>
+          <tr><td>2</td><td align="left">Американо</td><td>50</td><td>60</td><td>70</td><td>3 хв</td></tr>
+          <tr><td>3</td><td align="left">Капучино</td><td>60</td><td>72</td><td>84</td><td>4 хв</td></tr>
+          <tr><td>4</td><td align="left">Лате</td><td>65</td><td>78</td><td>90</td><td>4 хв</td></tr>
+          <tr><td>5</td><td align="left">Матча лате</td><td>80</td><td>95</td><td>110</td><td>5 хв</td></tr>
+        </tbody>
+        <tfoot bgcolor="#f3e6d3">
+          <tr><td colspan="6" align="center"><i>Альтернативне молоко (вівсяне, мигдальне) — +15 грн</i></td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- ===== СПИСКИ ===== -->
+    <section id="how">
+      <h2>Як зробити замовлення</h2>
+      <ol type="1">
+        <li>Зареєструйтеся або увійдіть до особистого кабінету.</li>
+        <li>Оберіть напій та його об'єм у меню.</li>
+        <li>Додайте добавки (сироп, додатковий шот, альтернативне молоко).</li>
+        <li>Вкажіть кав'ярню та час, коли заберете замовлення.</li>
+        <li>Оплатіть онлайн і отримайте номер замовлення.</li>
+      </ol>
+
+      <h3>Чому обирають нас</h3>
+      <ul type="disc">
+        <li>Без черги — замовлення готове до вашого приходу</li>
+        <li>Свіже обсмаження зерна щотижня</li>
+        <li>Бонусна програма:
+          <ul type="circle">
+            <li>кожна 10-та кава — безкоштовно;</li>
+            <li>знижка 10% у день народження.</li>
+          </ul>
+        </li>
+        <li>3 кав'ярні в Києві</li>
+      </ul>
+
+      <h3>Наші адреси</h3>
+      <ol type="A">
+        <li>вул. Політехнічна, 14 (біля КПІ)</li>
+        <li>просп. Берестейський, 37</li>
+        <li>вул. Хрещатик, 22</li>
+      </ol>
+
+      <h4>Словник кавових термінів</h4>
+      <dl>
+        <dt><b>Еспресо</b></dt>
+        <dd>Міцний напій, приготований пропусканням гарячої води під тиском крізь мелену каву.</dd>
+        <dt><b>Капучино</b></dt>
+        <dd>Еспресо з гарячим молоком і густою молочною піною.</dd>
+      </dl>
+    </section>
+
+    <hr>
+
+    <!-- ===== ФОРМА ===== -->
+    <section id="order">
+      <h2>Оформити замовлення</h2>
+      <form action="#" method="post" name="orderForm">
+        <fieldset>
+          <legend><b>Дані замовлення</b></legend>
+          <table cellpadding="6">
+            <tr>
+              <td><label for="name">Ім'я:</label></td>
+              <td><input type="text" id="name" name="name" placeholder="Ваше ім'я" required></td>
+            </tr>
+            <tr>
+              <td><label for="phone">Телефон:</label></td>
+              <td><input type="tel" id="phone" name="phone" placeholder="+380 XX XXX XX XX" required></td>
+            </tr>
+            <tr>
+              <td><label for="email">E-mail:</label></td>
+              <td><input type="email" id="email" name="email" placeholder="name@example.com"></td>
+            </tr>
+            <tr>
+              <td><label for="drink">Напій:</label></td>
+              <td>
+                <select id="drink" name="drink">
+                  <option value="espresso">Еспресо</option>
+                  <option value="americano">Американо</option>
+                  <option value="cappuccino" selected>Капучино</option>
+                  <option value="latte">Лате</option>
+                  <option value="matcha">Матча лате</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td>Об'єм:</td>
+              <td>
+                <input type="radio" id="s" name="size" value="S"><label for="s">S</label>
+                <input type="radio" id="m" name="size" value="M" checked><label for="m">M</label>
+                <input type="radio" id="l" name="size" value="L"><label for="l">L</label>
+              </td>
+            </tr>
+            <tr>
+              <td>Добавки:</td>
+              <td>
+                <input type="checkbox" id="syrup" name="extras" value="syrup"><label for="syrup">Сироп</label>
+                <input type="checkbox" id="shot" name="extras" value="shot"><label for="shot">Додатковий шот</label>
+                <input type="checkbox" id="oat" name="extras" value="oat"><label for="oat">Вівсяне молоко</label>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="qty">Кількість:</label></td>
+              <td><input type="number" id="qty" name="qty" min="1" max="10" value="1"></td>
+            </tr>
+            <tr>
+              <td><label for="time">Час отримання:</label></td>
+              <td><input type="time" id="time" name="time" required></td>
+            </tr>
+            <tr>
+              <td><label for="comment">Коментар:</label></td>
+              <td><textarea id="comment" name="comment" rows="3" cols="35" placeholder="Побажання до замовлення"></textarea></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>
+                <input type="submit" value="Замовити">
+                <input type="reset" value="Очистити">
+              </td>
+            </tr>
+          </table>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== ПІДВАЛ ===== -->
+  <footer>
+    <hr>
+    <p align="center">
+      <small>
+        &copy; 2026 Кав'ярня Aroma. Розробник: Соколан Валерій, група ІК-43, ФІОТ, кафедра ІСТ.<br>
+        <a href="about.html">Опис предметного середовища та бізнес-логіки</a> |
+        <a href="mailto:aroma@example.com">aroma@example.com</a>
+      </small>
+    </p>
+  </footer>
+
+</body>
+</html>

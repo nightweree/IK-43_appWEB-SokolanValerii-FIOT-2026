@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<circle cx="60" cy="60" r="56" fill="#3b2418"/>
+<path d="M34 50h44v22a22 22 0 0 1-44 0z" fill="#f3e6d3"/>
+<path d="M78 56h6a9 9 0 0 1 0 18h-6" fill="none" stroke="#f3e6d3" stroke-width="5"/>
+<path d="M46 30c-4 6 4 8 0 14M58 26c-4 6 4 8 0 14M70 30c-4 6 4 8 0 14" fill="none" stroke="#d9a066" stroke-width="3" stroke-linecap="round"/>
+<text x="60" y="104" font-family="Georgia,serif" font-size="13" fill="#d9a066" text-anchor="middle">AROMA</text>
+</svg>
