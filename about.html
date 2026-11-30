@@ -3,15 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
   <title>Про застосунок — опис предметного середовища та бізнес-логіки</title>
 </head>
-<body bgcolor="#faf6f0" text="#2a1810" link="#8a4b24" vlink="#5c3218">
+<body class="about-page">
 
-  <header>
-    <p><a href="index.html">&larr; На головну сторінку</a></p>
-    <h1>WEB-застосунок «Кав'ярня Aroma»</h1>
+  <header class="site-header" id="top"><div class="container header-inner"><a href="index.html" class="logo"><img src="images/logo.svg" alt="Логотип" width="56" height="56"><span class="logo-text">Aroma</span></a><a href="index.html" class="btn btn--small btn--outline">&larr; На головну</a></div></header>
+  <div class="container about-content">
+  <header class="about-head">
+        <h1>WEB-застосунок «Кав'ярня Aroma»</h1>
     <p><i>Автор: Соколан Валерій, група ІК-43, ФІОТ, кафедра ІСТ</i></p>
-    <hr>
   </header>
 
   <main>
@@ -87,8 +89,8 @@
         <li>Система повинна нараховувати та списувати бонусні бали.</li>
       </ol>
       <h3>3.2 Нефункціональні вимоги</h3>
-      <table border="1" cellpadding="6" cellspacing="0">
-        <tr bgcolor="#e8d5bd"><th>Категорія</th><th>Вимога</th></tr>
+      <table class="price-table">
+        <tr><th>Категорія</th><th>Вимога</th></tr>
         <tr><td>Продуктивність</td><td>Завантаження сторінки — не більше 2 с; до 500 одночасних користувачів.</td></tr>
         <tr><td>Адаптивність</td><td>Коректне відображення на смартфонах, планшетах і ПК (від 320 px).</td></tr>
         <tr><td>Безпека</td><td>HTTPS, хешування паролів, оплата через сертифікований платіжний сервіс.</td></tr>
@@ -100,9 +102,10 @@
     </section>
   </main>
 
-  <footer>
+  </div>
+  <footer class="site-footer"><div class="container">
     <hr>
-    <p align="center"><small>&copy; 2026 Соколан Валерій, ІК-43</small></p>
+    <p class="copy">&copy; 2026 Соколан Валерій, ІК-43, ФІОТ ІСТ</p></div>
   </footer>
 </body>
 </html>
