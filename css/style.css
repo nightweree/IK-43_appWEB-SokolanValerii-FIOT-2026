@@ -629,3 +629,41 @@ input.valid { border-color: #27ae60; }
 .about-content section { background: #fff; border-radius: var(--radius); padding: 1.5rem 2rem; margin-bottom: 1.5rem; box-shadow: 0 2px 6px rgba(0,0,0,.06); }
 .about-content h2 { color: var(--coffee); border-bottom: 2px solid var(--caramel); padding-bottom: .3rem; }
 .about-content .price-table td { text-align: left; }
+
+/* ---------- Модальне вікно товару та кошик (ЛР №6–7) ---------- */
+.card { cursor: pointer; }
+.card .add-to-cart { margin-top: 0.75rem; }
+
+#product-modal .modal-box { text-align: center; }
+#product-modal img { margin: 0 auto 1rem; }
+#product-modal .price { font-size: 1.1rem; }
+
+.cart-list { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.5rem; }
+.cart-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+.cart-name { font-weight: 600; color: var(--coffee); }
+.cart-qty button, .cart-remove {
+  width: 1.8rem;
+  height: 1.8rem;
+  border: 1px solid var(--caramel);
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  color: var(--coffee);
+}
+.cart-remove { border-color: #c0392b; color: #c0392b; }
+.cart-empty { color: #8a7a6e; }
+.pagination { display: flex; gap: 1rem; align-items: center; justify-content: center; margin: 1rem 0; }
+.pagination[hidden] { display: none; }
+.pagination button:disabled { opacity: 0.4; cursor: not-allowed; }
+.cart-total { font-size: 1.2rem; text-align: right; }
+.pagination .btn { color: var(--coffee); border-color: var(--caramel); }
+.pagination .btn:hover:not(:disabled) { background: var(--caramel); }
